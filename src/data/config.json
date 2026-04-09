@@ -1,0 +1,283 @@
+{
+  "colors": {
+    "bg": "#F8F9FB",
+    "text": "#1a1a1a",
+    "accent": "#FF6B35",
+    "border": "#E0E0E0",
+    "primary": "#0052CC",
+    "surface": "#FFFFFF",
+    "text_muted": "#666666",
+    "primary_light": "#E8F0FF"
+  },
+  "content": {
+    "nav": [
+      "問題と解決",
+      "機能",
+      "お客様の声",
+      "料金"
+    ],
+    "sns": {
+      "line": "https://line.me",
+      "instagram": "https://instagram.com"
+    },
+    "tel": "03-XXXX-XXXX",
+    "logo": "CloudSync",
+    "cta_url": "#contact",
+    "cta_text": "無料で始める",
+    "features": [
+      {
+        "icon": "🔴",
+        "text": "ExcelやSlack、メールなど、情報がバラバラで一元管理ができない。チーム全体で最新情報を共有できず、判断が遅れる。",
+        "image": "https://picsum.photos/600/400?random=1",
+        "label": "問題",
+        "title": "【問題】複数ツールのデータが分散している"
+      },
+      {
+        "icon": "✅",
+        "text": "CloudSyncなら、複数のクラウドツールを自動連携。リアルタイムでデータが同期され、どのチームメンバーでも最新情報にアクセス可能。",
+        "image": "https://picsum.photos/600/400?random=2",
+        "label": "解決策",
+        "title": "【解決】すべてのデータを一つのプラットフォームに"
+      },
+      {
+        "icon": "🔴",
+        "text": "毎日、複数のツール間でデータを手入力。ヒューマンエラーも多く、品質管理に莫大な時間を費やしている。",
+        "image": "https://picsum.photos/600/400?random=3",
+        "label": "問題",
+        "title": "【問題】手作業でのデータ転記に時間がかかりすぎる"
+      },
+      {
+        "icon": "✅",
+        "text": "CloudSyncの自動同期機能なら、データ転記は完全自動化。チームは本来の業務に集中でき、月間10時間以上の時間が削減できます。",
+        "image": "https://picsum.photos/600/400?random=4",
+        "label": "解決策",
+        "title": "【解決】自動同期で人為的ミスをゼロに"
+      },
+      {
+        "icon": "🔴",
+        "text": "ツールごとに異なる権限設定。誰がどの情報にアクセスできるのか把握できず、不正なアクセスや情報漏洩のリスクが常にある。",
+        "image": "https://picsum.photos/600/400?random=5",
+        "label": "問題",
+        "title": "【問題】アクセス権限の管理が複雑で、セキュリティリスクが高い"
+      },
+      {
+        "icon": "✅",
+        "text": "CloudSyncなら、すべてのツールへのアクセス権を一箇所で管理。監査ログも自動記録され、コンプライアンス要件も満たせます。",
+        "image": "https://picsum.photos/600/400?random=6",
+        "label": "解決策",
+        "title": "【解決】一元的な権限管理で、セキュリティを強化"
+      }
+    ],
+    "features_2": [
+      {
+        "icon": "⚡",
+        "text": "複数のクラウドツール間でデータをリアルタイムに同期。常に最新のデータを全チームで共有できます。",
+        "title": "リアルタイム自動同期"
+      },
+      {
+        "icon": "🔐",
+        "text": "ISO27001認定、エンドツーエンド暗号化、多要素認証に対応。大企業の要件も満たします。",
+        "title": "エンタープライズセキュリティ"
+      },
+      {
+        "icon": "🤖",
+        "text": "複雑なデータフロー自動化も、ノーコードで簡単設定。エンジニア不要で業務プロセスを最適化。",
+        "title": "AI駆動の自動化ルール"
+      },
+      {
+        "icon": "📊",
+        "text": "直感的なビジュアルダッシュボードで、リアルタイムに業務状況を把握。意思決定が素早くなります。",
+        "title": "ダッシュボード＆レポート"
+      },
+      {
+        "icon": "🔗",
+        "text": "Salesforce、HubSpot、Slackなど、主要なビジネスツールと簡単に統合。カスタムAPI連携もサポート。",
+        "title": "500以上の統合連携"
+      },
+      {
+        "icon": "🎯",
+        "text": "導入から運用まで、プロフェッショナルなサポート。チャット・メール・電話で24時間対応可能（プランによる）。",
+        "title": "専任サポートチーム"
+      }
+    ],
+    "hero_title": "業務効率化の新標準へ",
+    "footer_desc": "CloudSyncは、クラウドツール間のデータ連携を自動化し、企業の生産性向上を支援するプラットフォームです。",
+    "testimonials": [
+      {
+        "role": "営業部部長 / 化学品メーカー",
+        "text": "データ転記作業が劇的に減りました。以前は毎日2時間以上かけていたのに、今は完全自動。チーム全体で月50時間以上が削減できたんです。その時間を戦略立案に使えるようになりました。",
+        "stars": 5,
+        "author": "田中太郎",
+        "avatar": "https://picsum.photos/100/100?random=10"
+      },
+      {
+        "role": "経営企画室長 / IT企業",
+        "text": "複数のツールを使っていてデータが一貫性を欠いていたんですが、CloudSyncで一元管理できるようになって、意思決定の質が上がりました。経営層もデータを信頼して使うようになりました。",
+        "stars": 5,
+        "author": "山田花子",
+        "avatar": "https://picsum.photos/100/100?random=11"
+      },
+      {
+        "role": "情報セキュリティ責任者 / 金融機関",
+        "text": "セキュリティ面での懸念がありましたが、CloudSyncはISO認定で権限管理も細かく設定できる。監査対応もスムーズになり、経営陣からの信頼も厚くなりました。",
+        "stars": 5,
+        "author": "佐藤次郎",
+        "avatar": "https://picsum.photos/100/100?random=12"
+      }
+    ],
+    "contact_title": "まずは無料で試してみませんか？",
+    "hero_cta_text": "14日間無料トライアル",
+    "hero_subtitle": "クラウド連携で、バラバラなデータを一元管理。チームの生産性が劇的に変わる。",
+    "pricing_plans": [
+      {
+        "name": "スターター",
+        "price": "¥2,980/月",
+        "features": [
+          "最大3つのツール自動連携",
+          "ユーザー数：5人まで",
+          "基本的なダッシュボード",
+          "メールサポート（営業時間内）",
+          "毎月の自動バックアップ"
+        ],
+        "description": "小規模チーム向け。最大3ツール連携",
+        "highlighted": false
+      },
+      {
+        "name": "ビジネス",
+        "price": "¥9,980/月",
+        "features": [
+          "500以上のツール自動連携",
+          "ユーザー数：50人まで",
+          "カスタムダッシュボード",
+          "AIベースの自動化ルール",
+          "優先サポート（チャット＆メール）",
+          "API連携サポート",
+          "毎日の自動バックアップ"
+        ],
+        "description": "成長企業向け。無制限の連携",
+        "highlighted": true
+      },
+      {
+        "name": "エンタープライズ",
+        "price": "カスタム",
+        "features": [
+          "無制限ツール連携＆ユーザー数",
+          "専任アカウントマネージャー",
+          "カスタム機能開発対応",
+          "24時間サポート（電話＆チャット）",
+          "SSO・多要素認証対応",
+          "年間SLA保証（99.99%）",
+          "リアルタイムセキュリティ監視"
+        ],
+        "description": "大企業向け。無制限のすべて",
+        "highlighted": false
+      }
+    ],
+    "pricing_title": "シンプルで透明な料金体系",
+    "contact_fields": [
+      {
+        "type": "text",
+        "label": "企業名"
+      },
+      {
+        "type": "text",
+        "label": "ご担当者名"
+      },
+      {
+        "type": "email",
+        "label": "メールアドレス"
+      },
+      {
+        "type": "tel",
+        "label": "電話番号"
+      },
+      {
+        "type": "text",
+        "label": "従業員数"
+      },
+      {
+        "type": "textarea",
+        "label": "お問い合わせ内容"
+      }
+    ],
+    "contact_submit": "トライアルに申し込む",
+    "features_title": "よくある問題 × 私たちの解決策",
+    "footer_columns": [
+      {
+        "links": [
+          {
+            "href": "#features",
+            "text": "機能一覧"
+          },
+          {
+            "href": "#pricing",
+            "text": "料金"
+          },
+          {
+            "href": "#integrations",
+            "text": "統合連携"
+          }
+        ],
+        "heading": "プロダクト"
+      },
+      {
+        "links": [
+          {
+            "href": "#docs",
+            "text": "ドキュメント"
+          },
+          {
+            "href": "#blog",
+            "text": "ブログ"
+          },
+          {
+            "href": "#webinar",
+            "text": "ウェビナー"
+          }
+        ],
+        "heading": "リソース"
+      },
+      {
+        "links": [
+          {
+            "href": "#about",
+            "text": "について"
+          },
+          {
+            "href": "#contact",
+            "text": "お問い合わせ"
+          },
+          {
+            "href": "#privacy",
+            "text": "プライバシー"
+          }
+        ],
+        "heading": "会社"
+      }
+    ],
+    "contact_subtitle": "14日間、すべての機能を無制限にお試しいただけます。クレジットカード不要です。",
+    "cta_section_text": "1000社以上がCloudSyncで生産性を向上させています。あなたの企業も、今日からスタートしませんか？",
+    "features_title_2": "CloudSyncの主な機能",
+    "footer_copyright": "© 2026 CloudSync Inc. All rights reserved.",
+    "pricing_subtitle": "ビジネスの規模に合わせて選べます。すべてのプランに14日間の無料トライアルがついています。",
+    "cta_section_title": "業務効率化は、今から始まる。",
+    "features_subtitle": "企業が直面するデータ管理の課題を、CloudSyncが一気に解決します",
+    "cta_section_button": "14日間無料トライアルを開始",
+    "hero_cta_secondary": "デモを見る",
+    "testimonials_title": "導入企業からの評価",
+    "features_subtitle_2": "ビジネスを加速させる、強力な機能たち",
+    "testimonials_subtitle": "CloudSyncを使うことで、チームの生産性はどう変わったのか"
+  },
+  "components": [
+    "header-bold-cta",
+    "hero-gradient-bold",
+    "features-alternating",
+    "features-card-grid",
+    "testimonials-cards",
+    "pricing-card-style",
+    "contact-form-with-info",
+    "cta-banner-gradient",
+    "footer-multi-column"
+  ],
+  "page_title": "CloudSync | クラウド連携で業務効率化を実現するプラットフォーム"
+}
